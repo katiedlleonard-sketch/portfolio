@@ -54,7 +54,7 @@ For this design, I created free-body diagrams to determine the forces acting on 
 Then, I picked a couple of different beam cross-sections and compared them. I ultimately chose the W 14 x 53 cross-section.
 
 Properties of W 14 x 53
-Cross-Sectional Area = $\15.6 in^2 = 0.01106 m^2 $
+Cross-Sectional Area = $ 15.6 in^2 = 0.01106 m^2 $
 Moment of Inertia, $\x = 541 in^4  = 2.25 * 10^-4 m^4 $
 Moment of Inertia, $\y = 57.7 in^4 = 2.40 * 10^-5 m^4 $
 S_x = $\541 in^4 = 0.00126 m^4$
