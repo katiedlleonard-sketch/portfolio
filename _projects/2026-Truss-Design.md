@@ -54,10 +54,10 @@ For this design, I created free-body diagrams to determine the forces acting on 
 Then, I picked a couple of different beam cross-sections and compared them. I ultimately chose the W 14 x 53 cross-section.
 
 Properties of W 14 x 53
-Cross-Sectional Area = 15.6 in^2 = 0.01106 m^2
-Moment of Inertia, x = 541 in^4  = 2.25 * 10^-4 m^4
-Moment of Inertia, y = 57.7 in^4 = 2.40 * 10^-5 m^4
-S_x = 541 in^4 = 0.00126 m^4
+Cross-Sectional Area = $\15.6 in^2 = 0.01106 m^2 $
+Moment of Inertia, $\x = 541 in^4  = 2.25 * 10^-4 m^4 $
+Moment of Inertia, $\y = 57.7 in^4 = 2.40 * 10^-5 m^4 $
+S_x = $\541 in^4 = 0.00126 m^4$
 
 
 I simplified the truss into a beam structure to approximate the maximum vertical deflection as 5wL^4/(384EI), where w is the load, L is the beam length, E is the Modulus of Elasticity, and I is the Moment of Inertia.
@@ -69,9 +69,9 @@ Density = 7866 kg/m^3
 Yield Strength (Tension) = 248 MPa
 
 
-As shown in the design, each truss has 41 m of beam. To calculate the total mass of beams used to build both trusses, I did 41 m * 0.01006 m^2 * 7866 kg/m^3 * 2 = 6492 kg. (One truss = 3246 kg)
+As shown in the design, each truss has 41 m of beam. To calculate the total mass of beams used to build both trusses, I did $\41 m * 0.01006 m^2 * 7866 kg/m^3 * 2 = 6492 kg$. (One truss = 3246 kg)
 
-This means w, the weight uniformly distributed across the truss, is (15,000 N + 3426 kg * 9.8 m/s^2)/(12 m) = 3901 N/m. Using the equations provided above, the maximum vertical deflection is 23.4 mm, which is less than the maximum of 25 mm. 
+This means w, the weight uniformly distributed across the truss, is $\(15,000 N + 3426 kg * 9.8 m/s^2)/(12 m) = 3901 N/m$. Using the equations provided above, the maximum vertical deflection is 23.4 mm, which is less than the maximum of 25 mm. 
 
 
 The forces on each beam are calculated using the relations calculated in the Free-Body Diagrams and are listed below:
@@ -101,7 +101,7 @@ F_DF | 3488339
 The Yield Strength (Tension) of Structural Steel is 248 MPa. The largest stress value here is 3.49 MPa, which gives a factor of safety well over 2.0.
 
 
-Buckling is also an important consideration. Because each beam is pinned-pinned, the L_eq is L. So, the P_cr = pi^2EI/(L^2). This design has two different beam lengths: 2.5 m and 3 m. Here, for the I value, I used the I about the y-axis, because it is smaller and therefore more prone to buckling. For the 2.5 m, the P_cr = 7.58E+06. For the 3 m, the P_cr = 5.27E+06
+Buckling is also an important consideration. Because each beam is pinned-pinned, the L_eq is L. So, the P_cr = $\pi^2EI/(L^2)$. This design has two different beam lengths: 2.5 m and 3 m. Here, for the I value, I used the I about the y-axis, because it is smaller and therefore more prone to buckling. For the 2.5 m, the $\P_cr = 7.58E+06$. For the 3 m, the $\P_cr = 5.27E+06$
 
 
 
