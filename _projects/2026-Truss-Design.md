@@ -87,15 +87,16 @@ F_DE, F_FE | 7314.243628 | T
 F_DF | 35108.36942 | C
 
 This gives a stress in each beam of:
-Stress Values	N/m^2 (Pa)
-F_AB, F_HI	2180211.596
-F_AC, F_GI	1308126.957
-F_BC, F_HG	2180211.596
-F_BD, F_FH	2616253.915
-F_CD, F_FG	726737.1986
-F_CE, F_EG	3052296.234
-F_DE, F_FE	726737.1986
-F_DF	3488338.553
+Member | Stress N/m^2 (Pa)
+|---|---|
+F_AB, F_HI | 2180211.596
+F_AC, F_GI | 1308126.957
+F_BC, F_HG | 2180211.596
+F_BD, F_FH | 2616253.915
+F_CD, F_FG | 726737.1986
+F_CE, F_EG | 3052296.234
+F_DE, F_FE | 726737.1986
+F_DF | 3488338.553
 
 The Yield Strength (Tension) of Structural Steel is 248 MPa. The largest stress value here is 3.49 MPa, which gives a factor of safety well over 2.0.
 
@@ -103,12 +104,6 @@ The Yield Strength (Tension) of Structural Steel is 248 MPa. The largest stress 
 Buckling is also an important consideration. Because each beam is pinned-pinned, the L_eq is L. So, the P_cr = pi^2EI/(L^2). This design has two different beam lengths: 2.5 m and 3 m. Here, for the I value, I used the I about the y-axis, because it is smaller and therefore more prone to buckling. For the 2.5 m, the P_cr = 7.58E+06. For the 3 m, the P_cr = 5.27E+06
 
 
-<img width="133" height="59" alt="image" src="https://github.com/user-attachments/assets/d33d0417-bc8d-4b8c-bfe5-faac2a566d55" />
-
-<img width="311" height="262" alt="image" src="https://github.com/user-attachments/assets/9aa49593-7dab-4432-aded-d29a691a2b77" />
-
-
-<img width="407" height="262" alt="image" src="https://github.com/user-attachments/assets/4d79e0d6-f342-4a98-b0c2-aa8e61d86e36" />
 
 
 neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
