@@ -42,7 +42,9 @@ Total Mass of Trusses: 6492 kg
 The Process
 Initial Sketches:
 ![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+
 I decided to limit each truss's height to 2 m, as that would reduce the amount of material used. I chose a structure very similar to a Warren truss, except the triangles were not exactly equilateral. I considered a couple of other truss structures, but decided this one would be optimal for limiting material while still providing a strong support base. 
+
 
 Truss Analysis:
 For this design, I created free-body diagrams to determine the forces acting on each member, as well as the reaction forces at the supports. I calculated these forces in terms of each other, the reaction forces, and the load.
@@ -60,13 +62,16 @@ S_x = 541 in^4 = 0.00126 m^4
 I simplified the truss into a beam structure to approximate the maximum vertical deflection as 5wL^4/(384EI), where w is the load, L is the beam length, E is the Modulus of Elasticity, and I is the Moment of Inertia.
 
 I selected Structural Steel as my material, which has the following material properties:
+
 Modulus of Elasticity = 200 GPa
 Density = 7866 kg/m^3
 Yield Strength (Tension) = 248 MPa
 
+
 As shown in the design, each truss has 41 m of beam. To calculate the total mass of beams used to build both trusses, I did 41 m * 0.01006 m^2 * 7866 kg/m^3 * 2 = 6492 kg. (One truss = 3246 kg)
 
 This means w, the weight uniformly distributed across the truss, is (15,000 N + 3426 kg * 9.8 m/s^2)/(12 m) = 3901 N/m. Using the equations provided above, the maximum vertical deflection is 23.4 mm, which is less than the maximum of 25 mm. 
+
 
 The forces on each beam are calculated using the relations calculated in the Free-Body Diagrams and are listed below:
 Member Loads	N	
@@ -91,6 +96,7 @@ F_DE, F_FE	726737.1986
 F_DF	3488338.553
 
 The Yield Strength (Tension) of Structural Steel is 248 MPa. The largest stress value here is 3.49 MPa, which gives a factor of safety well over 2.0.
+
 
 Buckling is also an important consideration. Because each beam is pinned-pinned, the L_eq is L. So, the P_cr = pi^2EI/(L^2). This design has two different beam lengths: 2.5 m and 3 m. Here, for the I value, I used the I about the y-axis, because it is smaller and therefore more prone to buckling. For the 2.5 m, the P_cr = 7.58E+06. For the 3 m, the P_cr = 5.27E+06
 
