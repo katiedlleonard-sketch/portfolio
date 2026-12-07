@@ -77,7 +77,7 @@ This means w, the weight uniformly distributed across the truss, is $\(15,000 N 
 The forces on each beam are calculated using the relations calculated in the Free-Body Diagrams and are listed below:
 |Member |	Loads (N)| Compression/Tension|
 |---|---|---|
-|F_(AB), F_(HI)| 21943 |C|
+|$/ F_(AB), F_(HI) $| 21943 |C|
 |F_(AC), F_(GI)| 13166 |T|
 |F_(BC), F_(HG)| 21943 |T|
 F_(BD), F_(FH) | 26331 | C
