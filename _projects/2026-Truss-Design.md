@@ -101,7 +101,7 @@ F_DF | 3488339
 The Yield Strength (Tension) of Structural Steel is 248 MPa. The largest stress value here is 3.49 MPa, which gives a factor of safety well over 2.0.
 
 
-Buckling is also an important consideration. Because each beam is pinned-pinned, the L_eq is L. So, the P_cr = $\pi^2EI/(L^2)$. This design has two different beam lengths: 2.5 m and 3 m. Here, for the I value, I used the I about the y-axis, because it is smaller and therefore more prone to buckling. For the 2.5 m, the $\P_cr = 7.58E+06$. For the 3 m, the $\P_cr = 5.27E+06$
+Buckling is also an important consideration. Because each beam is pinned-pinned, the L_eq is L. So, the $\ P_cr = pi^2EI/(L^2)$. This design has two different beam lengths: 2.5 m and 3 m. Here, for the I value, I used the I about the y-axis, because it is smaller and therefore more prone to buckling. For the 2.5 m, the $\ P_cr = 7.58E+06$. For the 3 m, the $\ P_cr = 5.27E+06$
 
 
 
