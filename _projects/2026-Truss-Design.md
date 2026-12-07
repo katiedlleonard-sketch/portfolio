@@ -77,26 +77,26 @@ This means w, the weight uniformly distributed across the truss, is (15,000 N + 
 The forces on each beam are calculated using the relations calculated in the Free-Body Diagrams and are listed below:
 |Member |	Loads (N)| Compression/Tension|
 |---|---|---|
-|F_AB, F_HI| 21942.73089	|C|
-|F_AC, F_GI| 13165.63853 |T|
-|F_BC, F_HG| 21942.73089 |T|
-F_BD, F_FH | 26331.27706 | C
-F_CD, F_FG | 7314.243628 | C
-F_CE, F_EG | 30719.82324 | T
-F_DE, F_FE | 7314.243628 | T
-F_DF | 35108.36942 | C
+|F_AB, F_HI| 21943 |C|
+|F_AC, F_GI| 13166 |T|
+|F_BC, F_HG| 21943 |T|
+F_BD, F_FH | 26331 | C
+F_CD, F_FG | 7314 | C
+F_CE, F_EG | 30720 | T
+F_DE, F_FE | 7314 | T
+F_DF | 35108 | C
 
 This gives a stress in each beam of:
 Member | Stress N/m^2 (Pa)
 |---|---|
-F_AB, F_HI | 2180211.596
-F_AC, F_GI | 1308126.957
-F_BC, F_HG | 2180211.596
-F_BD, F_FH | 2616253.915
-F_CD, F_FG | 726737.1986
-F_CE, F_EG | 3052296.234
-F_DE, F_FE | 726737.1986
-F_DF | 3488338.553
+F_AB, F_HI | 2180216
+F_AC, F_GI | 1308127
+F_BC, F_HG | 2180212
+F_BD, F_FH | 2616254
+F_CD, F_FG | 726737
+F_CE, F_EG | 3052296
+F_DE, F_FE | 726737
+F_DF | 3488339
 
 The Yield Strength (Tension) of Structural Steel is 248 MPa. The largest stress value here is 3.49 MPa, which gives a factor of safety well over 2.0.
 
