@@ -55,12 +55,12 @@ Then, I picked a couple of different beam cross-sections and compared them. I ul
 
 Properties of W 14 x 53
 Cross-Sectional Area = $\ 15.6 in^2 = 0.01106 m^2 $
-Moment of Inertia, $\x = 541 in^4  = 2.25 * 10^-4 m^4 $
-Moment of Inertia, $\y = 57.7 in^4 = 2.40 * 10^-5 m^4 $
-S_x = $\541 in^4 = 0.00126 m^4$
+Moment of Inertia, $\ x = 541 in^4  = 2.25 * 10^-4 m^4 $
+Moment of Inertia, $\ y = 57.7 in^4 = 2.40 * 10^-5 m^4 $
+S_x = $\ 541 in^4 = 0.00126 m^4$
 
 
-I simplified the truss into a beam structure to approximate the maximum vertical deflection as 5wL^4/(384EI), where w is the load, L is the beam length, E is the Modulus of Elasticity, and I is the Moment of Inertia.
+I simplified the truss into a beam structure to approximate the maximum vertical deflection as $\ 5wL^4/(384EI)$, where w is the load, L is the beam length, E is the Modulus of Elasticity, and I is the Moment of Inertia.
 
 I selected Structural Steel as my material, which has the following material properties:
 
@@ -69,7 +69,7 @@ Density = 7866 kg/m^3
 Yield Strength (Tension) = 248 MPa
 
 
-As shown in the design, each truss has 41 m of beam. To calculate the total mass of beams used to build both trusses, I did $\41 m * 0.01006 m^2 * 7866 kg/m^3 * 2 = 6492 kg$. (One truss = 3246 kg)
+As shown in the design, each truss has 41 m of beam. To calculate the total mass of beams used to build both trusses, I did $\ 41 m * 0.01006 m^2 * 7866 kg/m^3 * 2 = 6492 kg$. (One truss = 3246 kg)
 
 This means w, the weight uniformly distributed across the truss, is $\(15,000 N + 3426 kg * 9.8 m/s^2)/(12 m) = 3901 N/m$. Using the equations provided above, the maximum vertical deflection is 23.4 mm, which is less than the maximum of 25 mm. 
 
