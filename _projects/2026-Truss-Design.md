@@ -34,7 +34,7 @@ Design Requirements:
 - Design must be rigid, constructed from straight members connected by idealized pin joints, and be symmetrical about the centerline of the bridge.
 
 The Final Design: 
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Shaded rendering of earlier version]({{ "/assets/images/Initial Design" | relative_url }}){: .inline-image-r style="width: 200px"}
 Material: Structural Steel
 Cross-Section: W 14 x 53
 Total Mass of Trusses: 6492 kg
