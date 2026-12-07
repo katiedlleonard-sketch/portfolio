@@ -18,8 +18,9 @@ The Ithaca community plans to build a lightweight pedestrian bridge across a nar
 
 Design Requirements: 
 
-|Bridge Span | 12 m |
+|Feature | Value|
 |---|---|
+|Bridge Span | 12 m |
 |Truss Height| 2.0-3.0 m |
 |Bridge Width | 2.0 m|
 |Maximum Vertical Load (uniformly distrubted) due to Pedestrians | 30 kN |
