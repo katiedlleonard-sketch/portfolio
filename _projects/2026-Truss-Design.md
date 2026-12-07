@@ -18,7 +18,7 @@ The Ithaca community plans to build a lightweight pedestrian bridge across a nar
 
 Design Requirements: 
 
----
+|---|---|
 |Bridge Span | 12 m |
 |Truss Height| 2.0-3.0 m |
 |Bridge Width | 2.0 m|
@@ -27,7 +27,7 @@ Design Requirements:
 |Maximum Allowable Vertical Deflection | 25 mm |
 |Support Conditions | Pin and Roller |
 |Structural Configurations | Planar, Pin-jointed truss |
----
+
 
 - Loading must also be transferred symmetrically to the two longitudinal trusses
 - The self-weight of the truss members must also be considered
