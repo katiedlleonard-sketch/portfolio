@@ -17,7 +17,7 @@ Executive Summary + Design Objectives
 The Ithaca community plans to build a lightweight pedestrian bridge across a narrow gorge. The bridge must support pedestrians safely while minimizing the amount of material used in its construction. 
 
 Design Requirements: 
-
+| | |
 |---|---|
 |Bridge Span | 12 m |
 |Truss Height| 2.0-3.0 m |
