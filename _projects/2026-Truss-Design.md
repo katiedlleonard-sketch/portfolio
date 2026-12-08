@@ -23,7 +23,7 @@ Design Requirements:
 |Bridge Span | 12 m |
 |Truss Height| 2.0-3.0 m |
 |Bridge Width | 2.0 m|
-|Maximum Vertical Load (uniformly distrubted) due to Pedestrians | 30 kN |
+|Maximum Vertical Load (uniformly distributed) due to Pedestrians | 30 kN |
 |Minimum Factor of Safety | 2.0 |
 |Maximum Allowable Vertical Deflection | 25 mm |
 |Support Conditions | Pin and Roller |
@@ -32,7 +32,7 @@ Design Requirements:
 
 - Loading must also be transferred symmetrically to the two longitudinal trusses
 - The self-weight of the truss members must also be considered
-- Design must be rigid, constructed from straight members connected by idealized pin joints, and be symmetrical about the centerline of the bridge.
+- The design must be rigid, constructed from straight members connected by idealized pin joints, and be symmetrical about the centerline of the bridge.
 
 The Final Design: 
 ![Shaded rendering of earlier version]({{ "/assets/images/Initial Design" | relative_url }}){: .inline-image-r style="width: 200px"}
