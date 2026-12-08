@@ -1,5 +1,5 @@
 ---
-layout: Project
+layout: project
 title: Truss Design
 description: Truss design for a pedestrian bridge
 technologies:
@@ -32,21 +32,21 @@ Design Requirements:
 - The design must be rigid, constructed from straight members connected by idealized pin joints, and be symmetrical about the centerline of the bridge.
 
 The Final Design: 
-![Shaded rendering of earlier version]({{ "/assets/images/InitialTrussDesign.HEIC" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Final Sketch/Design]({{ "/assets/images/InitialTrussDesign.HEIC" | relative_url }}){: .inline-image-r style="width: 200px"}
 - Material: Structural Steel
 - Cross-Section: W 14 x 53
 - Total Mass of Trusses: 6492 kg
 
 The Process
 Initial Sketches:
-![First Design]({{ "/assets/images/IMG_2804.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![First Design]({{ "/assets/images/InitialTrussDesign.HEICg" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 I decided to limit each truss's height to 2 m, as that would reduce the amount of material used. I chose a structure very similar to a Warren truss, except the triangles were not exactly equilateral. I considered a couple of other truss structures, but decided this one would be optimal for limiting material while still providing a strong support base. 
 
 
 Truss Analysis:
 For this design, I created free-body diagrams to determine the forces acting on each member, as well as the reaction forces at the supports. I calculated these forces in terms of each other, the reaction forces, and the load.
-![Shaded rendering of earlier version]({{ "/assets/images/Joint Analysis Trusses.pdf" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Free Body Diagrams analyzing each member]({{ "/assets/images/Joint Analysis Trusses.pdf" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 Then, I picked a couple of different beam cross-sections and compared them. I ultimately chose the W 14 x 53 cross-section.
 
@@ -70,6 +70,8 @@ As shown in the design, each truss has 41 m of beam. To calculate the total mass
 
 This means w, the weight uniformly distributed across the truss, is $\(15,000 N + 3426 kg * 9.8 m/s^2)/(12 m) = 3901 N/m$. Using the equations provided above, the maximum vertical deflection is 23.4 mm, which is less than the maximum of 25 mm. 
 
+
+Additional Justification:
 
 The forces on each beam are calculated using the relations calculated in the Free-Body Diagrams and are listed below:
 |Member |	Loads (N)| Compression/Tension|
@@ -97,10 +99,4 @@ F_DF | 3488339
 
 The Yield Strength (Tension) of Structural Steel is 248 MPa. The largest stress value here is 3.49 MPa, which gives a factor of safety well over 2.0.
 
-
 Buckling is also an important consideration. Because each beam is pinned-pinned, the L_eq is L. So, the P_cr = pi^2EI/(L^2). This design has two different beam lengths: 2.5 m and 3 m. Here, for the I value, I used the I about the y-axis, because it is smaller and therefore more prone to buckling. For the 2.5 m, the P_cr = 7.58E+06$. For the 3 m, the P_cr = 5.27E+06
-
-
-
-
-neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
