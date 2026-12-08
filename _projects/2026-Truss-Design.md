@@ -39,14 +39,14 @@ The Final Design:
 
 The Process
 Initial Sketches:
-![First Design]({{ "/assets/images/InitialTrussDesign.HEICg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![First Design]({{ "/assets/images/IMG_2084.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 I limited each truss's height to 2 m to reduce material use. I chose a structure very similar to a Warren truss, except the triangles were not exactly equilateral. I considered a couple of other truss structures, but decided this one would be optimal for limiting material while still providing a strong support base. 
 
 
 Truss Analysis:
 For this design, I created free-body diagrams to determine the forces acting on each member, as well as the reaction forces at the supports. I calculated these forces in terms of each other, the reaction forces, and the load.
-![Free Body Diagrams analyzing each member]({{ "/assets/images/Joint Analysis Trusses.pdf" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Free Body Diagrams analyzing each member]({{ "/assets/images/IMG_2807.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 Then, I picked a couple of different beam cross-sections and compared them. I considered W 16 x 31, W 21 x 62, and W 14 x 53. I ultimately chose the W 14 x 53 cross-section because it had the smallest cross-sectional area of the three while still meeting all of the other design requirements. 
 
