@@ -32,7 +32,7 @@ Design Requirements:
 - The design must be rigid, constructed from straight members connected by idealized pin joints, and be symmetrical about the centerline of the bridge.
 
 The Final Design: 
-![Final Sketch/Design]({{ "/assets/images/InitialTrussDesign.HEIC" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Final Sketch/Design]({{ "/assets/images/FinalTrussDesign.jpeg" | relative_url }}){: .inline-image-r style="width: 200px"}
 - Material: Structural Steel
 - Cross-Section: W 14 x 53
 - Total Mass of Trusses: 6492 kg
