@@ -46,7 +46,7 @@ I decided to limit each truss's height to 2 m, as that would reduce the amount o
 
 Truss Analysis:
 For this design, I created free-body diagrams to determine the forces acting on each member, as well as the reaction forces at the supports. I calculated these forces in terms of each other, the reaction forces, and the load.
-![Shaded rendering of earlier version]({{ "/assets/images/radio-machine.jpg" | relative_url }}){: .inline-image-r style="width: 200px"}
+![Shaded rendering of earlier version]({{ "/assets/images/Joint Analysis Trusses.pdf" | relative_url }}){: .inline-image-r style="width: 200px"}
 
 Then, I picked a couple of different beam cross-sections and compared them. I ultimately chose the W 14 x 53 cross-section.
 
